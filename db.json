@@ -1,0 +1,13 @@
+{
+  "users": [
+    { "id": "user1", "username": "hasan", "role": "user", "purchasedCourses": [], "notifications": [] },
+    { "id": "master1", "username": "engin", "role": "master", "purchasedCourses": [], "notifications": [] },
+    { "id": "admin1", "username": "admin", "role": "admin", "purchasedCourses": [], "notifications": [] }
+  ],
+  "courses": [
+    { "id": "c1", "title": "Node.js ile API Geliştirme", "description": "Backend geliştirme", "masterId": "master1", "price": 250.00 },
+    { "id": "c2", "title": "React ile Frontend", "description": "React kursu", "masterId": "master1", "price": 300.00 }
+  ],
+  "payments": [],
+  "liveRequests": []
+}
